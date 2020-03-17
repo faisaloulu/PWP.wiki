@@ -145,7 +145,23 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: 
+  This project is a Job Search application where Jobseeker find jobs from database and company can find the right jobseekers. 
+This project API is based on different functions exposed to the client are for example 
+1- get a job with search parameter from the client when user wants to search for jobs like “IOS Developer”
+2- Get all Job seekers related to parameters set by Company to see how many job seekers there are related to a specific jobs.
+3- Get Jobseeker and company Credibility and Monitoring report data for analytics
+4- Users can get jobseeker profile information in some areas in Finland. 
+
+
+
+
+
+
+
+
+
+
 
 
 
