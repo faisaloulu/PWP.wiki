@@ -202,7 +202,11 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+
+Clients are web and mobile apps and they will get this data from our API using Get Request in the JSON form. This request will be secure with URL authentication with username and password and the client will fetch and parse this JSON into information and display on client screen and in case of edit or change information by client we will do this with ORM mapping and security features. Parts of our API like Job descriptions and company information is fetched by both clients. 
+
+
 
 
 
