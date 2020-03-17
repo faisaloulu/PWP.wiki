@@ -91,7 +91,13 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: 
+
+This project is useful for students and unemployed people and tracks their progress and develops their skills to make them more useful for companies in the future. I want to develop this project because I want to design and develop job API which is giving data about companies, Job Seekers and jobs by these companies in Finland. This API is well developed for other web applications or machines to fetch the company’s information to develop another business process with them. 
+We use our API for clients like Mobile, Tablet, Watch and Web-based Applications to get related jobs and jobseekers on-screen, applying for a job or jobs in favorites, monitor company credibility, Jobseeker Credibility and monitoring in current time. Developers from other companies could buy these APIs to access the information related to Finland companies and jobs by them and if needed job seeker information. 
+
+Why is API is useful because it will save time and money for recruitment companies as they are getting information about companies, jobs, and jobseeker easily by implementing our Job API? 
+
 
 ## Main concepts and relations
 ---
