@@ -2,7 +2,7 @@
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
 |**Project title** |    |                       
-|Author 1 name|         |                 
+|Author 1 name|Faisal Maqsood Qadri|                 
 |Author 2 name|LiuTianzhao|                
 |Author 3 name|         |                   
 |Author 4 name|         |                               
