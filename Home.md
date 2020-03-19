@@ -4,6 +4,6 @@
 |**Project title** |    |                       
 |Author 1 name|Faisal Maqsood Qadri|                 
 |Author 2 name|LiuTianzhao|                
-|Author 3 name|         |                   
+|Author 3 name|ZhangShouhua|                   
 |Author 4 name|         |                               
 |Evaluation mode |      |                   
