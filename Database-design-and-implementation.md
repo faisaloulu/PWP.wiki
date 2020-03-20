@@ -111,15 +111,16 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+
 :pencil2: 
 our design is clear and obvious so we don't use the above table.
 Our project has mainly two tasks, one is finding a proper job used by a jobseeker, who wants to choose accroding to it's
 category and region. another is publishing a job provided by a company.
 Besides, this system provides an API used for business analysis, but this is secondary.
-:pencil2: 
-<body>
-<img src = "1.jpg"/>
-</body>
+
+:pencil2: *Do not forget to include a diagram presenting the relations*
+![](C:\Users\LiuTianzhao\Desktop\1.jpg)
+
 ## Database implementation
 ---
 <details>
