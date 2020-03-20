@@ -183,37 +183,32 @@ Besides, this system provides an API used for business analysis, but this is sec
 
 ---
 :pencil2: *You do not need to write anything in this section, just complete the implementation.*
+
 here's part of code
--- -----------------------------------------------------
--- Table `mydb`.`jobseeker`
--- -----------------------------------------------------
-CREATE TABLE IF NOT EXISTS `mydb`.`jobseeker` (
-  `id_seeker` INT NOT NULL,
-  `username` VARCHAR(45) NULL,
-  `password` VARCHAR(45) NULL,
-  `speciality` VARCHAR(45) NULL,
-  `CV` VARCHAR(45) NULL,
-  `identity` VARCHAR(45) NULL,
-  `address` VARCHAR(45) NULL,
-  `telephone` VARCHAR(45) NULL,
-  `desired position` VARCHAR(45) NULL,
-  `desired region` VARCHAR(45) NULL,
-  PRIMARY KEY (`id_seeker`))
-ENGINE = InnoDB;
+* -- Table `mydb`.`jobseeker`
+* CREATE TABLE IF NOT EXISTS `mydb`.`jobseeker` (
+*  `id_seeker` INT NOT NULL,
+* `username` VARCHAR(45) NULL,
+* `password` VARCHAR(45) NULL,
+* `speciality` VARCHAR(45) NULL,
+* `CV` VARCHAR(45) NULL,
+* `identity` VARCHAR(45) NULL,
+  * `address` VARCHAR(45) NULL,
+  * `telephone` VARCHAR(45) NULL,
+  * `desired position` VARCHAR(45) NULL,
+  * `desired region` VARCHAR(45) NULL,
+  * PRIMARY KEY (`id_seeker`))
+* ENGINE = InnoDB;
 
-
--- -----------------------------------------------------
--- Table `mydb`.`job`
--- -----------------------------------------------------
-CREATE TABLE IF NOT EXISTS `mydb`.`job` (
-  `id_job` INT NOT NULL,
-  `job_name` VARCHAR(45) NULL,
-  `description` VARCHAR(45) NULL,
-  `salary` VARCHAR(45) NULL,
-  `number of applicants` INT NULL,
-  PRIMARY KEY (`id_job`))
-ENGINE = InnoDB;
-
+* -- Table `mydb`.`job`
+* CREATE TABLE IF NOT EXISTS `mydb`.`job` (
+ *  `id_job` INT NOT NULL,
+  * `job_name` VARCHAR(45) NULL,
+  * `description` VARCHAR(45) NULL,
+  * `salary` VARCHAR(45) NULL,
+  * `number of applicants` INT NULL,
+  * PRIMARY KEY (`id_job`))
+* ENGINE = InnoDB;
 
 ### Database testing
 ---
