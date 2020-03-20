@@ -114,9 +114,14 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 ||||||| 
 ||||||| 
 ||||||| 
-
-:pencil2: *Do not forget to include a diagram presenting the relations*
-
+We don't need to use the above table, because our design is obvious that don't need lots of description.
+Our project has mainly two tasks, one is finding a proper job used by a jobseeker, who wants to choose accroding to it's
+category and region. another is publishing a job provided by a company.
+Besides, this system provides an API used for business analysis, but this is secondary.
+:pencil2: 
+<body>
+<img src = "1.jpg"/>
+</body>
 ## Database implementation
 ---
 <details>
