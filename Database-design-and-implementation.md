@@ -276,6 +276,8 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 
 :pencil2: *You do not need to write anything here. Just complete the implementation*
 
+![](https://github.com/faisaloulu/PWP/blob/master/database_test.JPG)
+
 ---
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
