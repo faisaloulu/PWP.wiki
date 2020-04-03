@@ -117,11 +117,16 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
+|categorys       |     |                 |
+|regions       |     |                 |
 |josb_by_category       | /api/{category}/jobs/->collection    | a seeker choose what kind of job he want                   |
 |job_by_region       |    /api/{region}/jobs/->collection          |  a seeker check description of a job in specific category                   |
-|job|/api/jobs | a seeker check description of a job in specific region|
-|company|/api/{category}/jobs/{job_id}/company| a seeker wants to check the company that provides the job he is intrested in|
-|jobs in company|api/{category}/jobs/{job_id}/company/jobs|
+|job_by_category_region|/api/jobs | a seeker check description of a job in specific region|
+|job_information|/api/jobs | a seeker check description of a job in specific region|
+|job_apply | a seeker check description of a job in specific region|
+|jobs_by_company|api/{category}/jobs/{job_id}/company/jobs|
+|applicants|/api/{category}/jobs/{job_id}/company| a seeker wants to check the company that provides the job he is intrested in|
+
 
 :pencil2: *Draw here your state machine diagram*
 
