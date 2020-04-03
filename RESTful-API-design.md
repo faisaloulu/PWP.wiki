@@ -118,6 +118,7 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |add_job_seeker /log in |     |                 |
+|edit_job_seeker /log in |     |                 |
 |categorys       |     |                 |
 |regions       |     |                 |
 |josb_by_category       | /api/{category}/jobs/->collection    | a seeker choose what kind of job he want                   |
