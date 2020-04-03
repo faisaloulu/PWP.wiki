@@ -127,7 +127,9 @@ You can get a maximum of 2.5 points after completing this section.
 |job_apply | a seeker check description of a job in specific region|
 |jobs_by_company|api/{category}/jobs/{job_id}/company/jobs|
 |add_company|api/{category}/jobs/{job_id}/company/jobs|
+|edit_company|api/{category}/jobs/{job_id}/company/jobs|
 |add_job|api/{category}/jobs/{job_id}/company/jobs|
+|edit_job|api/{category}/jobs/{job_id}/company/jobs|
 |applicants|/api/{category}/jobs/{job_id}/company| a seeker wants to check the company that provides the job he is intrested in|
 
 
