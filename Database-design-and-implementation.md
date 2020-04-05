@@ -185,30 +185,35 @@ Besides, this system provides an API used for business analysis, but this is sec
 :pencil2: *You do not need to write anything in this section, just complete the implementation.*
 
 here's part of code
-* -- Table `mydb`.`jobseeker`
-* CREATE TABLE IF NOT EXISTS `mydb`.`jobseeker` (
-*  `id_seeker` INT NOT NULL,
-* `username` VARCHAR(45) NULL,
-* `password` VARCHAR(45) NULL,
-* `speciality` VARCHAR(45) NULL,
-* `CV` VARCHAR(45) NULL,
-* `identity` VARCHAR(45) NULL,
-  * `address` VARCHAR(45) NULL,
-  * `telephone` VARCHAR(45) NULL,
-  * `desired position` VARCHAR(45) NULL,
-  * `desired region` VARCHAR(45) NULL,
-  * PRIMARY KEY (`id_seeker`))
-* ENGINE = InnoDB;
+* class jobseeker(db.Model):
+*    id = db.Column(db.Integer, primary_key=True)
+*    username = db.Column(db.String(20), nullable=True)
+*    password = db.Column(db.String(20), nullable=True)
+*    real_name = db.Column(db.String(20), nullable=True)
+*    specialty = db.Column(db.String(20), nullable=True)
+*    identify = db.Column(db.String(20), nullable=True)
+*    address = db.Column(db.String(20), nullable=True)
+*    desired_position = db.Column(db.String(20), nullable=True)
+*    desired_address = db.Column(db.String(20), nullable=True)
+*    CV = db.Column(db.String(20), nullable=True)
 
-* -- Table `mydb`.`job`
-* CREATE TABLE IF NOT EXISTS `mydb`.`job` (
- *  `id_job` INT NOT NULL,
-  * `job_name` VARCHAR(45) NULL,
-  * `description` VARCHAR(45) NULL,
-  * `salary` VARCHAR(45) NULL,
-  * `number of applicants` INT NULL,
-  * PRIMARY KEY (`id_job`))
-* ENGINE = InnoDB;
+*class job(db.Model):
+*    id = db.Column(db.Integer, primary_key=True)
+*    job_name = db.Column(db.String(20), nullable=False)
+*    salary = db.Column(db.String(20), nullable=False)
+*    description = db.Column(db.String(20), nullable=False)
+*    applicants = db.Column(db.Integer, nullable=False)
+*    category = db.Column(db.String(20), nullable=False)
+*    region = db.Column(db.String(20), nullable=False)
+
+*class Company(db.Model):
+*    id = db.Column(db.Integer, primary_key=True)
+*    comany_name = db.Column(db.String(20), nullable=False)
+*    address = db.Column(db.String(20), nullable=False)
+*    introduction = db.Column(db.String(20), nullable=False)
+*    logo = db.Column(db.String(20), nullable=False)
+*    telephone = db.Column(db.String(20), nullable=False)
+*    applicants = db.Column(db.String(20), nullable=False)
 
 ### Database testing
 ---
