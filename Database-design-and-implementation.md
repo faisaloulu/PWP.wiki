@@ -120,7 +120,7 @@ Besides, this system provides an API used for business analysis, but this is sec
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-![](https://github.com/faisaloulu/PWP/blob/master/mysql_diagram.JPG)
+![](https://github.com/faisaloulu/PWP/blob/master/ER diagram.JPG)
 
 ## Database implementation
 ---
@@ -197,7 +197,7 @@ here's part of code
 *    desired_address = db.Column(db.String(20), nullable=True)
 *    CV = db.Column(db.String(20), nullable=True)
 
-*class job(db.Model):
+* class job(db.Model):
 *    id = db.Column(db.Integer, primary_key=True)
 *    job_name = db.Column(db.String(20), nullable=False)
 *    salary = db.Column(db.String(20), nullable=False)
@@ -206,7 +206,7 @@ here's part of code
 *    category = db.Column(db.String(20), nullable=False)
 *    region = db.Column(db.String(20), nullable=False)
 
-*class Company(db.Model):
+* class Company(db.Model):
 *    id = db.Column(db.Integer, primary_key=True)
 *    comany_name = db.Column(db.String(20), nullable=False)
 *    address = db.Column(db.String(20), nullable=False)
