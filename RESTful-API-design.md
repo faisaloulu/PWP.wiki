@@ -117,26 +117,20 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|job_seeker_register |     |                 |
-|log in |     |                 |
-|edit_job_seeker /log in |     |                 |
-|delete_job_seeker/log in |     |                 |
-|categorys       |     |                 |
-|regions       |     |                 |
-|josb_by_category       | /api/{category}/jobs/->collection    | a seeker choose what kind of job he want                   |
-|job_by_region       |    /api/{region}/jobs/->collection          |  a seeker check description of a job in specific category                   |
-|job_by_category_region|/api/jobs | a seeker check description of a job in specific region|
-|job_information|/api/jobs | a seeker check description of a job in specific region|
-|job_apply | a seeker check description of a job in specific region|
-|jobs_by_company|api/{category}/jobs/{job_id}/company/jobs|
-|company_register|api/{category}/jobs/{job_id}/company/jobs|
-|company_log_in|api/{category}/jobs/{job_id}/company/jobs|
-|edit_company|api/{category}/jobs/{job_id}/company/jobs|
-|add_job|api/{category}/jobs/{job_id}/company/jobs|
-|edit_job|api/{category}/jobs/{job_id}/company/jobs|
-|delete_job|api/{category}/jobs/{job_id}/company/jobs|
-|applicants|/api/{category}/jobs/{job_id}/company| a seeker wants to check the company that provides the job he is intrested in|
-
+|Jobs       |   /api/jobs/           |     all the jobs                 |
+|Job       |  /api/jobs/{id_job}            |     a job information          |
+|Companys       |   /api/companys/           |     all the companies offering jobs         |
+|Company       |  /api/company/{id_company}            |     a company information          |
+|JobsByComany       |   /api/categorys/{id_category}/regions/{id_region}/companys/{id_company}/jobs/| Jobs offered by the company                 |
+|Categorys       |  /api/categorys/            |     all job categories         |
+|Category       |   /api/categorys/{id_category}           |     a category information         |
+|JobsByCategory       |  /api/categorys/{id_category}/regions/{id_region}/companys/{id_company}/jobs/|jobs of the category          |
+|Regions       |  /api/regions/            |     all regions         |
+|Region       |   /api/regions/{id_region}           |     a region information         |
+|JobsByRegion       |  /api/categorys/{id_category}/regions/{id_region}/companys/{id_company}/jobs/           |     jobs of the region          |
+|SeekersByJob       |  /api/jobs/{id_job}/seekers/           |     all seekers that applied the job         |
+|JobsBySeeker       |   /api/jobs/seekers/{id_seeker}/           |     all jobs applied by the seeker         |
+|Seeker       |  /api/seekers/{id_seeker}/           |     a seeker information          |
 
 :pencil2: *Draw here your state machine diagram*
 
@@ -180,12 +174,20 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|category|*|||*|*| 
-|job|*|*||*|*|  
-|company|*|*||*|*|  
-|jobs in company|*|*||*|*| 
-|Resource Name 5||||||  
-
+|Jobs|X||||| 
+|Job|X|X||X|X|  
+|Companys|X|||X||  
+|Company|X|X|||X| 
+|JobsByCompany|X|||X||  
+|JobsByCatalog|X|||||  
+|Catalog|X|X|||X|
+|Catalogs|X|||X||  
+|JobsByRegion|X|||||  
+|Region|X|X|||X|
+|Regions|X|||X|| 
+|SeekersByJob|X|||||  
+|Seeker|X|X||||
+|JobsBySeeker|X||||X| 
 
 
 ## API design
@@ -316,7 +318,7 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+||Zhang Shouhua|| 
+||Liu Tianzhao|| 
 |||| 
 |||| 
