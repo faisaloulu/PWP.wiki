@@ -118,19 +118,19 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |Jobs       |   /api/jobs/           |     all the jobs                 |
-|Job       |  /api/jobs/{id_job}            |     a job information          |
+|Job       |  /api/jobs/{job}            |     a job information          |
 |Companys       |   /api/companys/           |     all the companies offering jobs         |
-|Company       |  /api/company/{id_company}            |     a company information          |
-|JobsByComany       |   /api/categorys/{id_category}/regions/{id_region}/companys/{id_company}/jobs/| Jobs offered by the company                 |
+|Company       |  /api/company/{company}            |     a company information          |
+|JobsByComany       |   /api/companys/{company}/jobs/| Jobs offered by the company                 |
 |Categorys       |  /api/categorys/            |     all job categories         |
-|Category       |   /api/categorys/{id_category}           |     a category information         |
-|JobsByCategory       |  /api/categorys/{id_category}/regions/{id_region}/companys/{id_company}/jobs/|jobs of the category          |
+|Category       |   /api/categorys/{category}           |     a category information         |
+|JobsByCategory       |  /api/categorys/{category}/jobs/|jobs of the category          |
 |Regions       |  /api/regions/            |     all regions         |
-|Region       |   /api/regions/{id_region}           |     a region information         |
-|JobsByRegion       |  /api/categorys/{id_category}/regions/{id_region}/companys/{id_company}/jobs/           |     jobs of the region          |
-|SeekersByJob       |  /api/jobs/{id_job}/seekers/           |     all seekers that applied the job         |
-|JobsBySeeker       |   /api/jobs/seekers/{id_seeker}/           |     all jobs applied by the seeker         |
-|Seeker       |  /api/seekers/{id_seeker}/           |     a seeker information          |
+|Region       |   /api/regions/{region}           |     a region information         |
+|JobsByRegion       |  /api/regions/{id_region}/jobs/           |     jobs of the region          |
+|SeekersByJob       |  /api/jobs/{job}/seekers/           |     all seekers that applied the job         |
+|JobsBySeeker       |   /api/jobs/seekers/{seeker}/           |     all jobs applied by the seeker         |
+|Seeker       |  /api/seekers/{seeker}/           |     a seeker information          |
 
 :pencil2: *Draw here your state machine diagram*
 
@@ -185,9 +185,8 @@ ___
 |JobsByRegion|X|||||  
 |Region|X|X|||X|
 |Regions|X|||X|| 
-|SeekersByJob|X|||||  
 |Seeker|X|X||||
-|JobsBySeeker|X||||X| 
+|JobSeeker|X|||X|X| 
 
 
 ## API design
