@@ -128,8 +128,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Regions       |  /api/regions/            |     all regions         |
 |Region       |   /api/regions/{region}           |     a region information         |
 |JobsByRegion       |  /api/regions/{id_region}/jobs/           |     jobs of the region          |
-|SeekersByJob       |  /api/jobs/{job}/seekers/           |     all seekers that applied the job         |
-|JobsBySeeker       |   /api/jobs/seekers/{seeker}/           |     all jobs applied by the seeker         |
+|JobSeeker       |   /api/jobs/{job}/seekers/{seeker}/           |     all jobs applied by the seeker or  all seekers that applying the job        |
 |Seeker       |  /api/seekers/{seeker}/           |     a seeker information          |
 
 :pencil2: *Draw here your state machine diagram*
