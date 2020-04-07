@@ -152,7 +152,7 @@ Besides, this system provides an API used for business analysis, but this is sec
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-![](https://github.com/faisaloulu/PWP/blob/master/ER diagram.JPG)
+![](https://github.com/faisaloulu/PWP/blob/master/ER%20diagram.JPG)
 
 ## Database implementation
 ---
