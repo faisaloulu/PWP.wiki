@@ -133,7 +133,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *Draw here your state machine diagram*
 
-![](https://github.com/faisaloulu/PWP/blob/master/Untitled Diagram0408.png)
+![](https://github.com/faisaloulu/PWP/blob/master/APIMap0408.png)
 ## Uniform interface
 
 ---
@@ -259,6 +259,7 @@ You can get a maximum of 13.75 points in this section:
 
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
+
 ![](https://github.com/faisaloulu/PWP/blob/master/JobSeekAPI0408.md)
 
 
