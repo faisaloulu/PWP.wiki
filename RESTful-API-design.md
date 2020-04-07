@@ -260,7 +260,7 @@ You can get a maximum of 13.75 points in this section:
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
 
-![](https://github.com/faisaloulu/PWP/blob/master/JobSeekAPI0408.md)
+[hypermedia](https://github.com/faisaloulu/PWP/blob/master/JobSeekAPI0408.md)
 
 
 ## REST conformance
