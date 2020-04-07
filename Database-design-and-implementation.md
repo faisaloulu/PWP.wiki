@@ -111,9 +111,18 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|job seeker table||||| |
 |seeker_id|integer|integer|specific id of a job seeker|Unique| primary key|
-|seeker_id|integer|integer|specific id of a job seeker|Unique| primary key|
-
+|seeker_name|string|a...z|real name of a job seeker|not Unique| |
+|identify|string|a...z|identify of a job seeker(e.g. student)|not Unique| |
+|specialty|string|a...z|specialty of a job seeker(e.g. JAVA)|not Unique| |
+|address|string|a...z|Where a job seeker live|not Unique| |
+|phone number|Integer|a list of number|phone number of a job seeker|Unique| |
+|desired_position|string|a...z|what job does a job seeker want|not Unique| |
+|desired_address|string|a...z|which city a job seeker want to work in|not Unique| |
+|CV|string|a...z|a description of a job seeker|Unique| |
+|seek table||||| |
+|seeker_id|string|a...z|real name of a job seeker|not Unique| |
 :pencil2: 
 Our project has mainly two tasks, one is finding a proper job used by a jobseeker, who wants to choose accroding to it's
 category and region. another is publishing a job provided by a company.
