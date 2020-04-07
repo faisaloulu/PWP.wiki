@@ -216,36 +216,6 @@ Besides, this system provides an API used for business analysis, but this is sec
 ---
 :pencil2: *You do not need to write anything in this section, just complete the implementation.*
 
-here's part of code
-* class jobseeker(db.Model):
-*    id = db.Column(db.Integer, primary_key=True)
-*    username = db.Column(db.String(20), nullable=True)
-*    password = db.Column(db.String(20), nullable=True)
-*    real_name = db.Column(db.String(20), nullable=True)
-*    specialty = db.Column(db.String(20), nullable=True)
-*    identify = db.Column(db.String(20), nullable=True)
-*    address = db.Column(db.String(20), nullable=True)
-*    desired_position = db.Column(db.String(20), nullable=True)
-*    desired_address = db.Column(db.String(20), nullable=True)
-*    CV = db.Column(db.String(20), nullable=True)
-
-* class job(db.Model):
-*    id = db.Column(db.Integer, primary_key=True)
-*    job_name = db.Column(db.String(20), nullable=False)
-*    salary = db.Column(db.String(20), nullable=False)
-*    description = db.Column(db.String(20), nullable=False)
-*    applicants = db.Column(db.Integer, nullable=False)
-*    category = db.Column(db.String(20), nullable=False)
-*    region = db.Column(db.String(20), nullable=False)
-
-* class Company(db.Model):
-*    id = db.Column(db.Integer, primary_key=True)
-*    comany_name = db.Column(db.String(20), nullable=False)
-*    address = db.Column(db.String(20), nullable=False)
-*    introduction = db.Column(db.String(20), nullable=False)
-*    logo = db.Column(db.String(20), nullable=False)
-*    telephone = db.Column(db.String(20), nullable=False)
-*    applicants = db.Column(db.String(20), nullable=False)
 
 ### Database testing
 ---
