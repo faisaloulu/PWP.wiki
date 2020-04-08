@@ -311,20 +311,20 @@ You can get a maximum of 8.0 points in this section:
 
 :pencil2: *Write here your text*
 <ul>
-<li>Addressability
-Every API is addressable because every API has its own URI.For example, the uri of jobs-all is /api/jobs, the uri of jobs-edit is /api/jobs/{job}. 
-<li>Statlessness
-Every request of APIs happens in complete isolation. When the client makes a request, it includes all information necessary for the server to fulfill that request. The server never relies on information from previous requests.
-<li>Uniform interface
-Can do only a few basic things to a resource. Adopts four basic methods for the four most common operations:
+<li>Addressability</li>
+<p>Every API is addressable because every API has its own URI.For example, the uri of jobs-all is /api/jobs, the uri of jobs-edit is /api/jobs/{job}.</p> 
+<li>Statlessness</li>
+<p>Every request of APIs happens in complete isolation. When the client makes a request, it includes all information necessary for the server to fulfill that request. The server never relies on information from previous requests.</p>
+<li>Uniform interface</li>
+<p>Can do only a few basic things to a resource. Adopts four basic methods for the four most common operations:</p>
 <ol>
-<li>Retrieve a representation of a resource: HTTP GET
-<li>Create a new resource: HTTP POST to an existing URI
-<li>Modify an existing resource: HTTP PUT to an existing URI
-<li>Delete an existing resource: HTTP DELETE
+<li>Retrieve a representation of a resource: HTTP GET</li>
+<li>Create a new resource: HTTP POST to an existing URI</li>
+<li>Modify an existing resource: HTTP PUT to an existing URI</li>
+<li>Delete an existing resource: HTTP DELETE</li>
 </ol>
-<li>Connectedness
-As you can see from the picture above, there is a reachable path between any two resources.So they meet the connectedness.
+<li>Connectedness</li>
+<p>As you can see from the picture above, there is a reachable path between any two resources.So they meet the connectedness.</p>
 </ul>
 
 ## Resources allocation
