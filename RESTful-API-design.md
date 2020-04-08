@@ -173,7 +173,7 @@ ___
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |Jobs|X||||| 
-|Job|X|X||X|X|  
+|Job|X|X|||X|  
 |Companys|X|||X||  
 |Company|X|X|||X| 
 |JobsByCompany|X|||X||  
