@@ -313,7 +313,7 @@ You can get a maximum of 8.0 points in this section:
 <ul>
 <li>Addressability</li>
 <p>Every API is addressable because every API has its own URI.For example, the uri of jobs-all is /api/jobs, the uri of jobs-edit is /api/jobs/{job}.</p> 
-<li>Statlessness</li>
+<li>Statelessness</li>
 <p>Every request of APIs happens in complete isolation. When the client makes a request, it includes all information necessary for the server to fulfill that request. The server never relies on information from previous requests.</p>
 <li>Uniform interface</li>
 <p>Can do only a few basic things to a resource. Adopts four basic methods for the four most common operations:</p>
