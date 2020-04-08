@@ -310,19 +310,22 @@ You can get a maximum of 8.0 points in this section:
 
 
 :pencil2: *Write here your text*
-Addressability
+<ul>
+<li>Addressability
 Every API is addressable because every API has its own URI.For example, the uri of jobs-all is /api/jobs, the uri of jobs-edit is /api/jobs/{job}. 
-Statlessness
+<li>Statlessness
 Every request of APIs happens in complete isolation. When the client makes a request, it includes all information necessary for the server to fulfill that request. The server never relies on information from previous requests.
-Uniform interface
+<li>Uniform interface
 Can do only a few basic things to a resource. Adopts four basic methods for the four most common operations:
- Retrieve a representation of a resource: HTTP GET
- Create a new resource: HTTP POST to an existing URI
- Modify an existing resource: HTTP PUT to an existing URI
- Delete an existing resource: HTTP DELETE
-Connectedness
+<ol>
+<li>Retrieve a representation of a resource: HTTP GET
+<li>Create a new resource: HTTP POST to an existing URI
+<li>Modify an existing resource: HTTP PUT to an existing URI
+<li>Delete an existing resource: HTTP DELETE
+</ol>
+<li>Connectedness
 As you can see from the picture above, there is a reachable path between any two resources.So they meet the connectedness.
-
+</ul>
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
