@@ -133,7 +133,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *Draw here your state machine diagram*
 
-![](https://github.com/faisaloulu/PWP/blob/master/APIMap0408.png)
+![](https://github.com/faisaloulu/PWP/blob/master/APIMap.png)
 ## Uniform interface
 
 ---
