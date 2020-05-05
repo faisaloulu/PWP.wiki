@@ -76,7 +76,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Write here your text*<br>
 Our client is so simple now, and we even didn't implement all the functions that Api provides. I am willing to write a javascript version client in the future including functions that a company providing a job and a seeker applying a job.<br>
 Our finding_job system can only support one seeker now,which is not practical in real life. I will make more modification to support several seekers.<br>
 I plan to depoly our project with the help of tomcat and docker.So other users can access to this finding_job system
