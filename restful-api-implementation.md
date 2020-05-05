@@ -75,8 +75,16 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 :pencil2: *Write here your text*
-
-
+|  Resource name       | Resource url | Resource description |
+|:-------------------: |:------------:|:--------------------:|
+|CompanyCollection|/api/companys/|all the companys|
+|CompanyItem|/api/companys/{company_id}|a companys item|
+|Jobs_By_Company|/api/companys/{company_id}/jobs|jobs provided by a company|
+|JobCollection|/api/jobs/|all the jobs|
+|JobItem|/api/companys/{company_id}/jobs/{job_id}|a job item |
+|Seekers_By_Job|/api/companys/{company_id}/jobs/{job_id}/seekers_by_job|who has applied the job|
+|SeekerItem|/api/seekers/|a seeker item|
+|Jobs_By_Seeker|/api/seekers/{seeker_id}/jobs_by_seeker/|which jobs a seeker has applied|
 
 ## Resources implementation
 <details>
