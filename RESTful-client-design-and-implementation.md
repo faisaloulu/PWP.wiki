@@ -115,8 +115,9 @@ You can get a maximum of 2.0 points in this section:
 
 
 :pencil2: *Write here your text*
+
 In our client, we can add a new company, edit or delete information of it, release a new job, edit or delete information of a job 
-![](https://github.com/faisaloulu/PWP/blob/master/use case diagram.png)
+![](https://github.com/faisaloulu/PWP/blob/master/use%20case%20diagram.jpg)
 
 ## Client design
 ### GUI layout
