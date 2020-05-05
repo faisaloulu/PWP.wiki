@@ -157,6 +157,7 @@ You can get a maximum of 1.5 points in this section:
 
 :pencil2: *Add your diagrams here*
 
+our client a terminal version one, it is so simple that it is just one single file, named company_user. this client can be used by company to manage its information and release a new job. We didn't implement all the functions that API can do.
 ### Screen workflow
 
 ---
@@ -193,6 +194,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Add your diagrams here*
+Companys(add a new company)--Company(edit,delete or check jobs of it)--Jobs(add a new job)--Job(edit,delete or show a job)
 
 ## Client implementation
 
@@ -269,6 +271,10 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+![](https://github.com/faisaloulu/PWP/blob/master/use%20case%20diagram.JPG)
+![](https://github.com/faisaloulu/PWP/blob/master/use%20case%20diagram.JPG)
+![](https://github.com/faisaloulu/PWP/blob/master/use%20case%20diagram.JPG)
+
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
