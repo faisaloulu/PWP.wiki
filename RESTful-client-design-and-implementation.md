@@ -271,16 +271,13 @@ Companys(add a new company)--Company(edit,delete or check jobs of it)--Jobs(add 
 ---
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
-![](https://github.com/faisaloulu/PWP/blob/master/use%20case%20diagram.JPG)
-![](https://github.com/faisaloulu/PWP/blob/master/use%20case%20diagram.JPG)
-![](https://github.com/faisaloulu/PWP/blob/master/use%20case%20diagram.JPG)
+![](https://github.com/faisaloulu/PWP/blob/master/client%20screenshot%20companys.JPG
+![](https://github.com/faisaloulu/PWP/blob/master/client%20screenshot%20company.JPG)
+![](https://github.com/faisaloulu/PWP/blob/master/client%20screenshot%20jobs.JPG)
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Programmming|Liu Tianzhao|3 days| 
+|Give some suggestions and finish exercise|Zhang Shouhua|3 days| 
