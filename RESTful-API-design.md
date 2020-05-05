@@ -330,7 +330,5 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Zhang Shouhua|| 
-||Liu Tianzhao|| 
-|||| 
-|||| 
+|API design and writing documentation|Zhang Shouhua|10 days| 
+|give some suggestion and transfer documentation to Apiary|Liu Tianzhao|1 days| 
