@@ -289,8 +289,5 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||LiuTianzhao|| 
-||ZhangShouhua|| 
-|||| 
-|||| 
-|||| 
+||LiuTianzhao|2 days| 
+||ZhangShouhua|2 days| 
