@@ -157,11 +157,11 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Write here your text*<br>
 API design is most difficult, because you need to determine which route a user will follow. actually, our project is after simplified. The real life software is much more complicated.<br>
 When implementing the project, I got three mainly difficultys:<br>
 1  I don't know a db.table in sqlAlchemu can't be manipulate at first, So when I try to query or filter a n-to-n relationship table, the table doesn't have a query attribute.<br>
-2  I don't know how to handle url at first. Each resource should consider unknown parameters in url as its parameter. and this should be declared also in utils,namely the APIbuilder.
+2  I don't know how to handle url at first. Each resource should consider unknown parameters in url as its parameter. and this should be declared also in utils,namely the APIbuilder.<br>
 3  I don't konw how to run the given example project, the sensorhub example. I spent a lot of time to find resolusion online.
 
 
@@ -199,7 +199,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: *Write here your text*<br>
 This course is quite useful and practical. I love it. I have to say it is a bit difficult.<br>
 The exercises is very hard to finish, for me,a non-native English speaker, the description material in exercise is not easy to understand. Maybe it can be organized or interpret more clear and more simplified expression.
 
