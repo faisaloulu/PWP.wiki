@@ -77,7 +77,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 :pencil2: *Write here your text*
-
+Our client is so simple now, and we even didn't implement all the functions that Api provides. I am willing to write a javascript version client in the future including functions that a company providing a job and a seeker applying a job.<br>
+Our finding_job system can only support one seeker now,which is not practical in real life. I will make more modification to support several seekers.<br>
+I plan to depoly our project with the help of tomcat and docker.So other users can access to this finding_job system
 
 
 ## Lessons learnt
@@ -116,7 +118,8 @@ Discuss in this section the things that you would have done differently if you s
 
 
 :pencil2: *Write here your text*
-
+After learning this lecture and finishing this project. I understand the detail of Restful architecture better, understand what kind of benefit we can get when using a hypermedia documatation,namely Mason in this project.<br>
+With the help of documentation, profile in the other word, a client end developer can easily use function that Api provides.
 
 
 ## Comments about the project
@@ -155,7 +158,11 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 :pencil2: *Write here your text*
-
+API design is most difficult, because you need to determine which route a user will follow. actually, our project is after simplified. The real life software is much more complicated.<br>
+When implementing the project, I got three mainly difficultys:<br>
+1  I don't know a db.table in sqlAlchemu can't be manipulate at first, So when I try to query or filter a n-to-n relationship table, the table doesn't have a query attribute.<br>
+2  I don't know how to handle url at first. Each resource should consider unknown parameters in url as its parameter. and this should be declared also in utils,namely the APIbuilder.
+3  I don't konw how to run the given example project, the sensorhub example. I spent a lot of time to find resolusion online.
 
 
 ## Comments about the course
@@ -193,13 +200,10 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
-
+This course is quite useful and practical. I love it. I have to say it is a bit difficult.<br>
+The exercises is very hard to finish, for me,a non-native English speaker, the description material in exercise is not easy to understand. Maybe it can be organized or interpret more clear and more simplified expression.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|writing reflection|Liu Tianzhao|30 minutes| 
