@@ -117,7 +117,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Write here your text*<br>
 After learning this lecture and finishing this project. I understand the detail of Restful architecture better, understand what kind of benefit we can get when using a hypermedia documatation,namely Mason in this project.<br>
 With the help of documentation, profile in the other word, a client end developer can easily use function that Api provides.
 
