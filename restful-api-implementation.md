@@ -210,7 +210,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |programming|Liu Tianzhao|10 days| 
-|give some suggestion|Zhang Shouhua|1 days| 
+|give some instructions and finishing exercise|Zhang Shouhua|5 days| 
 
 
 
