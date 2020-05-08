@@ -280,4 +280,4 @@ Companys(add a new company)--Company(edit,delete or check jobs of it)--Jobs(add 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Programmming|Liu Tianzhao|3 days| 
-|Give some suggestions and finish exercise|Zhang Shouhua|3 days| 
+|finishing exercise|Zhang Shouhua|3 days| 
