@@ -260,8 +260,9 @@ You can get a maximum of 13.75 points in this section:
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
 
-[hypermedia](https://github.com/faisaloulu/PWP/blob/master/JobSeekAPI0408.md)
-https://jobseekapi.docs.apiary.io/#
+[hypermedia](https://github.com/faisaloulu/PWP/blob/master/JobSeekAPI0408.md)<br>
+https://jobseekapi.docs.apiary.io/#<br>
+they are same, hypermedia is downloaded from the url, the url is Apiary.
 
 ## REST conformance
 
